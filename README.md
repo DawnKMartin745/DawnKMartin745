@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hey folks, I'm DawnKMartin745 🎧
 
-<!--
-**DawnKMartin745/DawnKMartin745** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer. Turning coffee into commits.
 
-Here are some ideas to get you started:
+I'm a AI engineer. Probably debugging something.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Things I'm into
+
+- debugging
+- side projects
+
+## Languages
+
+- Conversational Greek
+
+## Tech I use
+
+- Lua
+- Go
+- Swift
+- C++ & Python
+- Swift & iOS
+- Go & PostgreSQL
+
+## What I'm up to
+
+- 🧪 Exploring developer tooling
+- 🔨 Building a tiny web service
+
+## Fun fact
+
+- ⚡ My side projects have side projects.
+
+_Always happy to talk shop._
